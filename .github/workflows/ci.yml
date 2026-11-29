@@ -224,13 +224,13 @@ jobs:
         run: cargo doc --locked --workspace --all-features --no-deps
 
   msrv:
-    name: Rust 1.98 compatibility
+    name: Rust 1.100 compatibility
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.98.0
+          toolchain: 1.100.0
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: . -> target

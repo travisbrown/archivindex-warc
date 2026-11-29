@@ -90,10 +90,11 @@ scheme its records use.
 
 ## Development
 
-The workspace requires Rust 1.98 or later. Its SQLite dependency can use a system library or compile
-from source with the revisit index's `bundled` feature, as in the commands below. The archiver's
-command-line tool lives under [tools/archivindex-archiver-cli](tools/archivindex-archiver-cli/). Its
-optional `wreq` feature needs a native BoringSSL toolchain; see
+The workspace requires Rust 1.100 or later. Its SQLite dependency can use a system library or
+compile from source with the revisit index's `bundled` feature, as in the commands below. The
+archiver's command-line tool lives under
+[tools/archivindex-archiver-cli](tools/archivindex-archiver-cli/). Its optional `wreq` feature needs
+a native BoringSSL toolchain; see
 [the CLI notes](tools/archivindex-archiver-cli/README.md).
 
 Stored HTTP message parsing and body extraction come from `archivindex-http`. HTTP clients,

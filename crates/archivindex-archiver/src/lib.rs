@@ -315,7 +315,7 @@ impl From<archivindex_http_client::prepare::Error> for Error {
 pub enum ConfigError {
     /// The proxy URI is malformed or unsupported by the recorder.
     #[error(transparent)]
-    InvalidProxy(#[from] archivindex_http_client::InvalidProxy),
+    InvalidProxy(#[from] archivindex_http_client::ProxyError),
     /// The configured `User-Agent` cannot be sent or recorded safely.
     #[error(transparent)]
     InvalidUserAgent(#[from] UserAgentError),

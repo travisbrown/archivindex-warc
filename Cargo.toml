@@ -27,7 +27,7 @@ resolver = "3"
 version = "0.1.0"
 authors = ["Travis Brown <travisrobertbrown@gmail.com>"]
 edition = "2024"
-rust-version = "1.98"
+rust-version = "1.100"
 readme = "README.md"
 license = "GPL-3.0-only"
 repository = "https://github.com/travisbrown/archivindex-warc"
@@ -62,17 +62,17 @@ wiremock = "0.6.5"
 # The optional wreq backend needs observer hooks from a fork. Repeat the HTTP client
 # workspace patches here because Cargo ignores patches declared by dependencies.
 [patch.crates-io]
-wreq = { git = "https://github.com/travisbrown/wreq", rev = "bdb34167f759ec7dc62b5b73986fa30b2497be9d" }
+wreq = { git = "https://github.com/travisbrown/wreq", rev = "c0292cadc1bb380f4d02fd17b0ca65e3f6f08ded" }
 
 # Match the emulation profiles to the fork's TLS and HTTP/2 APIs.
-wreq-util = { git = "https://github.com/travisbrown/wreq-util", rev = "69af0555e88cb2882de7a4250a40a828d7eb9a61" }
+wreq-util = { git = "https://github.com/travisbrown/wreq-util", rev = "5a799115eede08bdc4375d451491352b9eb63fee" }
 
 # Use the TLS and HTTP codec revisions pinned by the observer fork.
-btls = { git = "https://github.com/0x676e67/btls", rev = "8879c026b548c25441f83ff58b39d7e22ba1b5b1" }
-btls-sys = { git = "https://github.com/0x676e67/btls", rev = "8879c026b548c25441f83ff58b39d7e22ba1b5b1" }
-tokio-btls = { git = "https://github.com/0x676e67/btls", rev = "8879c026b548c25441f83ff58b39d7e22ba1b5b1" }
-http2 = { git = "https://github.com/0x676e67/http2", rev = "3219d38910c22105ea7fc5464696f26589432e9c" }
-netty = { git = "https://github.com/0x676e67/netty", rev = "314db585d85e7ea9c15535f458e7324b800fc702" }
+btls = { git = "https://github.com/0x676e67/btls", rev = "d88da9f11b2cc0384aae816f4aab103b783ca336" }
+btls-sys = { git = "https://github.com/0x676e67/btls", rev = "d88da9f11b2cc0384aae816f4aab103b783ca336" }
+tokio-btls = { git = "https://github.com/0x676e67/btls", rev = "d88da9f11b2cc0384aae816f4aab103b783ca336" }
+http2 = { git = "https://github.com/0x676e67/http2", rev = "ddb99c6db7222b1c3b9c72d1286b22b1dfb32918" }
+netty = { git = "https://github.com/0x676e67/netty", rev = "bcf094a10daa51d0d47ba4d3cc7222ae8594ce76" }
 
 [[workspace.metadata.archivindex-build.exemptions]]
 package = "archivindex-warc"

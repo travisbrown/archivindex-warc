@@ -99,7 +99,7 @@ pub fn warcinfo_record(warc_name: &str, options: &WarcinfoOptions<'_>) -> Result
     }
     if let Some(proxy) = options.proxy {
         let proxy = url::Url::parse(proxy)
-            .map_err(archivindex_http_client::InvalidProxy::from)
+            .map_err(archivindex_http_client::ProxyError::from)
             .map_err(ConfigError::from)?;
         builder = builder.field(
             WarcinfoField::from("archivindex-proxy"),
@@ -184,7 +184,7 @@ mod tests {
         assert!(matches!(
             result,
             Err(Error::InvalidConfig(ConfigError::InvalidProxy(
-                archivindex_http_client::InvalidProxy::InvalidUrl(
+                archivindex_http_client::ProxyError::InvalidUrl(
                     url::ParseError::InvalidIpv6Address
                 )
             )))
