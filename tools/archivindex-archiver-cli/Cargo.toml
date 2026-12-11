@@ -37,7 +37,7 @@ fluent-uri.workspace = true
 thiserror.workspace = true
 tracing.workspace = true
 wreq = { version = "=0.16.1", default-features = false, optional = true }
-wreq-util = { version = "=0.2.0", default-features = false, optional = true, features = [
+wreq-util = { version = "=0.2.1", default-features = false, optional = true, features = [
   "emulation",
 ] }
 

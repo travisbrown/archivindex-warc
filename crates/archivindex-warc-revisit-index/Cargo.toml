@@ -30,7 +30,7 @@ archivindex-http-client.workspace = true
 archivindex-warc.workspace = true
 fluent-uri.workspace = true
 jiff.workspace = true
-rusqlite = "0.43"
+rusqlite = "0.44"
 thiserror.workspace = true
 
 [dev-dependencies]

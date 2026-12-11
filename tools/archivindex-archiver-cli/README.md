@@ -39,8 +39,7 @@ marked with `WARC-Protocol: h2`. It compiles BoringSSL from source and needs CMa
 compiler, and libclang. The implementation comes from `archivindex-http-client` in the
 [Archivindex repository](https://github.com/travisbrown/archivindex). Its unpublished `wreq` fork
 and matching TLS revisions are patched in the repository's root manifest. The manifest also pins
-upstream `wreq-util` to include an unreleased zstd dependency update that resolves security
-advisories.
+the `wreq-util` fork to keep its emulation profiles compatible with the HTTP and TLS APIs.
 
 Build from the repository root with:
 
